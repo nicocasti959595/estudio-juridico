@@ -1,10 +1,7 @@
 import { brand, contact, areas, faq, seo } from "@/lib/content";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
+  process.env.NEXT_PUBLIC_SITE_URL || "https://demo-abogados-v1.ideawebx.com";
 
 export function legalServiceJsonLd() {
   return {
